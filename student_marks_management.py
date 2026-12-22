@@ -159,5 +159,13 @@ print(f"{"Name":<12} {"Total":<10} {"Average":<12} {"Status"}")
 print("-" * 65)
 
 for name in students:
-    print(f"{name:<12} {totals[name]:<10} 
-          f"{average[name]}")
+    print(f"{name:<12} {totals[name]:<10} "
+          f"{averages[name]:<12.2f} {results[name]}")
+print("-" * 65)
+print("Total Students :", len(students))
+print("Passed         :", passed)
+print("Failed         :", failed)
+print("Distinction    :", distinction)
+print(f"Topper         : {topper} "
+      f"({averages[topper]:.2f})")
+
