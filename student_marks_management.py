@@ -154,3 +154,10 @@ distinction = sum(
 
 # The above technique is used in whole programme 
 
+# Displaying Final Table : 
+print(f"{"Name":<12} {"Total":<10} {"Average":<12} {"Status"}")
+print("-" * 65)
+
+for name in students:
+    print(f"{name:<12} {totals[name]:<10} 
+          f"{average[name]}")
