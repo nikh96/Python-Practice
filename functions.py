@@ -281,8 +281,43 @@
 # student("Nikhil", 20, "Python")   # Invalid, age and course are key-word only parameters. 
 
 # 3. Combining both -:
-def example(a, b, /, c, *, d, e):
-    print(a, b, c, d, e)
+# def example(a, b, /, c, *, d, e):
+#     print(a, b, c, d, e)
 
-example(10, 20, 30, d=40, e=50)    # Valid Output 
+# example(10, 20, 30, d=40, e=50)    # Valid Output 
+
+# Lambda Functions 
+# These are anonymous functions (unnamed). ye small operations ko compact form me define karne ke kaam me aate hain. 
+# square = lambda x: x * x 
+# print(square(5))
+# print(square(10))
+
+# syntax of lambda function :- lambda arguments: expression 
+
+# In Lambda :-
+# lambda is a keyword 
+# Sirf ek expression hota hai 
+# Expression ka result automatically return hota hai. 
+# Multiple statements nahi likh sakte. 
+
+# 2. Multiple Arguments 
+# add = lambda a, b: a + b 
+# print(add(10, 20))
+
+# 3. Conditional Arguments 
+# check = lambda x: "Even" if x % 2 == 0 else "Odd"
+# print(check(10))
+# print(check(7))
+
+# 4. Lambda with sorting 
+# students = [
+#     ("Aman", 85),
+#     ("Rahul", 70),
+#     ("Priya", 95),
+#     ("Neha", 80)
+# ]
+# students.sort(key=lambda x: x[1])
+# print(students)
+# Key=lambda x: x[1] -> iska mtlab ki sorting second element(marks) ke basis par hogi. 
+
 
